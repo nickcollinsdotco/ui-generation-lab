@@ -9,7 +9,7 @@ You can animate two kinds of source:
 
 Videos land in the `out/` folder as MP4.
 
-Keep this repo **private**. The licence allows using the animation in your own work but not republishing the library.
+This lab is public. It uses third-party animation code and a Claude skill from [Transitions.dev](https://transitions.dev). Those files are covered by the [bundled Transitions.dev licence](.claude/skills/transitions-ui-generation/LICENSE.txt); public visibility does not change those terms. The licence allows use in your own projects, but restricts republishing the collection or a substantial part of it as a competing library, motion pack, or animation kit.
 
 ---
 
@@ -18,6 +18,8 @@ Keep this repo **private**. The licence allows using the animation in your own w
 Use any one of these:
 - **VS Code / Cursor:** File → Open Folder → `ui-generation-lab`, then Terminal → New Terminal.
 - **Windows Explorer:** open `Documents\GITHUB\ui-generation-lab`, right-click empty space → **Open in Terminal**.
+
+Install Node.js with npm first. To render videos, you’ll also need Google Chrome (or `CHROME_PATH` pointing to a compatible Chromium executable) and `ffmpeg` on your PATH.
 
 Every command below is typed in that terminal. First time only:
 
@@ -83,7 +85,7 @@ Tips:
 
 ## 3. Video of a Figma design
 
-The animation traces the real structure (boxes, text, icons). A flat image of the design gives it nothing to trace, so Claude rebuilds the Figma frame as HTML first. This uses the Figma connector, which is already connected to your Claude account.
+The animation traces the real structure (boxes, text, icons). A flat image of the design gives it nothing to trace, so Claude rebuilds the Figma frame as HTML first. For this workflow, connect the Figma connector in Claude and make sure your account can access the frame.
 
 **Step 1.** In Figma, right-click the frame (e.g. your card) → **Copy/Paste as** → **Copy link to selection**.
 
